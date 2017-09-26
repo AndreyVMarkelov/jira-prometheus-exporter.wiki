@@ -102,3 +102,12 @@ jvm_classes_loaded_total 149315.0
 # TYPE jvm_classes_unloaded_total counter
 jvm_classes_unloaded_total 57974.0
 ```
+**Examples:**
+1. Cpu
+<center><img src="cpu.png"/></center>
+
+2. Memory
+<center><img src="memory.png"/></center>
+
+3. Dashboard Views
+<center><img src="views.png"/></center>
