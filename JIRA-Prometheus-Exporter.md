@@ -9,7 +9,7 @@ Open JIRA's plug-in manager, and in the Find new add-ons section search for Copy
 After plugin is successfully installed the following link can be used to expose metrics: _<baseurl>/plugins/servlet/prometheus/metrics_
 
 **Metrics:**
-`
+```
 # HELP jvm_info JVM version info
 # TYPE jvm_info gauge
 jvm_info{version="1.8.0_102-b14",vendor="Oracle Corporation",} 1.0
@@ -101,4 +101,4 @@ jvm_classes_loaded_total 149315.0
 # HELP jvm_classes_unloaded_total The total number of classes that have been unloaded since the JVM has started execution
 # TYPE jvm_classes_unloaded_total counter
 jvm_classes_unloaded_total 57974.0
-`
+```
