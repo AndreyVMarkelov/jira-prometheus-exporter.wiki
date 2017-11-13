@@ -18,7 +18,7 @@ scrape_configs:
       - targets: ['myhost:2990']
 ```
 
-Optionally you can configure secret token to allow access only by token. On _JIRA administration_ locate and click _Prometheus Exporter Settings_. In opened window specify secret token. The scrape URL will be then: _<baseurl>/plugins/servlet/prometheus/metrics?token=secrettoken_. See, example:
+Optionally you can configure secret token to allow access only by token. On _JIRA Administration > Add-Ons_ locate and click _Prometheus Exporter Settings_. In opened window specify secret token. The scrape URL will be then: _<baseurl>/plugins/servlet/prometheus/metrics?token=secrettoken_. See, example:
 <center><img src="prom-sett.png"/></center>
 
 then prometheus.yml settings should looks like:
