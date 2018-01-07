@@ -32,7 +32,7 @@ then prometheus.yml settings should looks like:
       - targets: ['myhost:2990']
 ```
 
-Note: For datacenter, please, use s metrics. For example:
+Note: For datacenter, please, use config scrape metrics. For example:
 ```
 ...
 - targets: ['localhost:9090', 'localhost:9191']
