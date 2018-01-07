@@ -32,6 +32,16 @@ then prometheus.yml settings should looks like:
       - targets: ['myhost:2990']
 ```
 
+Note: For datacenter, please, use s metrics. For example:
+```
+...
+- targets: ['localhost:9090', 'localhost:9191']
+labels:
+    nodeId: node001
+    ip: host1
+...
+```
+
 **Metrics:**
 ```
 # HELP jvm_memory_bytes_used Used bytes of a given JVM memory area.
