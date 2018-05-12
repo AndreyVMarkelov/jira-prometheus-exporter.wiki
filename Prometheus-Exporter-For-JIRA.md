@@ -12,10 +12,10 @@ The _prometheus.yml_ settings looks like:
 ```
 scrape_configs:
   - job_name: 'jira'
-    scheme: https #change to http if don't you have https
+    scheme: https # change to http if don't you have https
     metrics_path: '/jira/plugins/servlet/prometheus/metrics'
     static_configs:
-      - targets: ['myhost:2990']
+      - targets: ['myhost:2990'] # Jira host and port you serve
 ```
 
 Optionally you can configure secret token to allow access only by token. On _JIRA Administration > Add-Ons_ locate and click _Prometheus Exporter Settings_. In opened window specify secret token. The scrape URL will be then: _<baseurl>/plugins/servlet/prometheus/metrics?token=secrettoken_. See, example:
@@ -24,12 +24,12 @@ Optionally you can configure secret token to allow access only by token. On _JIR
 then prometheus.yml settings should looks like:
 ```
   - job_name: 'jira'
-    scheme: https #change to http if don't you have https
+    scheme: https # change to http if don't you have https
     metrics_path: '/jira/plugins/servlet/prometheus/metrics'
     params:
-         token: ['1234567890'] # i'd reccomend use 128 symbol lenght long [A-Za-z0-9]
+         token: ['1234567890'] # I'd reccomend use 128 symbol lenght long [A-Za-z0-9]
     static_configs:
-      - targets: ['myhost:2990']
+      - targets: ['myhost:2990'] # Jira host and port you serve
 ```
 
 Note: For datacenter, please, use config scrape metrics. For example:
