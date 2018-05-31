@@ -4,7 +4,7 @@ The JIRA plugin _Prometheus Exporter For JIRA_ exposes JIRA JVM and issue metric
 
 Open JIRA's plug-in manager, and in the Find new add-ons section search for Copy To Clipboard and click Install. Alternatively, you can start from the Atlassian Marketplace page of [Prometheus Exporter For JIRA](https://marketplace.atlassian.com/plugins/ru.andreymarkelov.atlas.plugins.prom-jira-exporter).
 
-**[Usage:](#usage)**
+### [Usage:](#usage)
 
 After plugin is successfully installed the following link can be used to expose metrics: _<baseurl>/plugins/servlet/prometheus/metrics_
 
@@ -42,7 +42,7 @@ labels:
 ...
 ```
 
-**[Metrics:](#metrics)**
+### [Metrics:](#metrics)
 
 ```
 # HELP jvm_memory_bytes_used Used bytes of a given JVM memory area.
@@ -380,7 +380,8 @@ jvm_threads_deadlocked 0.0
 jvm_threads_deadlocked_monitor 0.0
 ```
 
-**[Examples:](#examples)**
+### [Examples:](#examples)
+
 1. CPU
 <center><img src="cpu.png"/></center>
 
