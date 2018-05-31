@@ -391,5 +391,6 @@ jvm_threads_deadlocked_monitor 0.0
 3. Dashboard Views
 <center><img src="views.png"/></center>
 
-### Grafana Dashboard
+### [Grafana Dashboards:](#dashboards)
+
 The official Grafana Dashboard is published [here](https://grafana.com/dashboards/5249).
