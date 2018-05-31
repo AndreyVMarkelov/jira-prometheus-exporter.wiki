@@ -381,7 +381,7 @@ jvm_threads_deadlocked_monitor 0.0
 ```
 
 **[Examples:](#examples)**
-1. Cpu
+1. CPU
 <center><img src="cpu.png"/></center>
 
 2. Memory
