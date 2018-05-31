@@ -1,8 +1,8 @@
-The JIRA plugin _Prometheus Exporter For JIRA_ exposes JIRA JVM and issue metrics for pull by [Prometheus](https://prometheus.io/).
+The Jira plugin _Prometheus Exporter For Jira_ exposes Jira JVM and issue metrics for pull by [Prometheus](https://prometheus.io/).
 
 ### [Installation and upgrade:](#installation)
 
-Open JIRA's plug-in manager, and in the Find new add-ons section search for Copy To Clipboard and click Install. Alternatively, you can start from the Atlassian Marketplace page of [Prometheus Exporter For JIRA](https://marketplace.atlassian.com/plugins/ru.andreymarkelov.atlas.plugins.prom-jira-exporter).
+Open Jira's plug-in manager, and in the Find new add-ons section search for Copy To Clipboard and click Install. Alternatively, you can start from the Atlassian Marketplace page of [Prometheus Exporter For Jira](https://marketplace.atlassian.com/plugins/ru.andreymarkelov.atlas.plugins.prom-jira-exporter).
 
 ### [Usage:](#usage)
 
@@ -18,7 +18,7 @@ scrape_configs:
       - targets: ['myhost:2990'] # Jira host and port you serve
 ```
 
-Optionally you can configure secret token to allow access only by token. On _JIRA Administration > Add-Ons_ locate and click _Prometheus Exporter Settings_. In opened window specify secret token. The scrape URL will be then: _<baseurl>/plugins/servlet/prometheus/metrics?token=secrettoken_. See, example:
+Optionally you can configure secret token to allow access only by token. On _Jira Administration > Add-Ons_ locate and click _Prometheus Exporter Settings_. In opened window specify secret token. The scrape URL will be then: _<baseurl>/plugins/servlet/prometheus/metrics?token=secrettoken_. See, example:
 <center><img src="jira_prom_settings.png"/></center>
 
 then prometheus.yml settings should looks like:
