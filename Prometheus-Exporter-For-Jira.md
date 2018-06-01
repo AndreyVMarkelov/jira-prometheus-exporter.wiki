@@ -1,4 +1,4 @@
-The Jira plugin _Prometheus Exporter For Jira_ exposes Jira JVM and issue metrics for pull by [Prometheus](https://prometheus.io/).
+The Jira plug-in _Prometheus Exporter For Jira_ exposes Jira JVM and issue metrics for pull by [Prometheus](https://prometheus.io/).
 
 ### [Installation and upgrade:](#installation)
 
@@ -6,7 +6,7 @@ Open Jira's plug-in manager, and in the Find new add-ons section search for Copy
 
 ### [Usage:](#usage)
 
-After plugin is successfully installed the following link can be used to expose metrics: _<baseurl>/plugins/servlet/prometheus/metrics_
+After plug-in is successfully installed the following link can be used to expose metrics: _<baseurl>/plugins/servlet/prometheus/metrics_
 
 The _prometheus.yml_ settings looks like:
 ```
